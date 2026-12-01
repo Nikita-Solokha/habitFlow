@@ -1,0 +1,8 @@
+{% extends "base.html" %}{% block title %}Вход — HabitFlow{% endblock %}
+{% block content %}<section class="auth-card"><a class="brand auth-brand" href="{{ url_for('login') }}"><span class="brand-mark">H</span><span>habit<span class="brand-light">flow</span></span></a>
+<div class="eyebrow">СНОВА ЗДЕСЬ?</div><h1>Продолжим<br><span>двигаться вперёд.</span></h1><p class="muted">Войдите в аккаунт и вернитесь к своим привычкам.</p>
+<form method="post" class="form-stack">{{ form.hidden_tag() }}
+<label>{{ form.username.label }}{{ form.username(class="field",placeholder="Ваш логин",autocomplete="username") }}</label>
+<label>{{ form.password.label }}{{ form.password(class="field",placeholder="••••••••",autocomplete="current-password") }}</label>
+<button class="button primary full" type="submit">Войти в аккаунт <span>→</span></button></form>
+<div class="auth-bottom">Впервые здесь? <a href="{{ url_for('register') }}">Создать аккаунт</a></div></section>{% endblock %}
